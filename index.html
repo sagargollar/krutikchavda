@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>KRUTIK CHAVDA — Selected work</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="topbar">
+        <a class="brand" href="#" id="logoReset"><img src="assets/krutikchavdalogo.gif" alt="Krutik Chavda"></a>
+        <nav aria-label="Primary">
+            <a href="#work" id="navWork" class="active">Work</a>
+            <a href="#about" id="navAbout">About</a>
+        </nav>
+        <span class="tagline">Illustrator | Branding &amp; Packaging · India</span>
+    </header>
+
+    <main id="work" class="stage" aria-label="Selected work gallery">
+        <div id="wall" class="wall"></div>
+    </main>
+
+    <footer class="inspector" aria-live="polite">
+        <div class="field">
+            <span class="label">Index</span>
+            <span class="value tabular" id="metaIndex">01 / 24</span>
+        </div>
+        <div class="field">
+            <span class="label">Project</span>
+            <span class="value" id="metaProject">KAFFE KOLLEKTIV</span>
+        </div>
+        <div class="field field-client">
+            <span class="label">Client</span>
+            <span class="value" id="metaClient">Specialty Coffee Roasters</span>
+        </div>
+        <div class="field field-scope">
+            <span class="label">Scope</span>
+            <span class="value" id="metaScope">Packaging, identity system</span>
+        </div>
+        <div class="field field-year">
+            <span class="label">Year</span>
+            <span class="value tabular" id="metaYear">2024</span>
+        </div>
+        <button type="button" class="cta-pill" id="startProject">Start a project ↗</button>
+    </footer>
+
+    <dialog id="detail" aria-labelledby="detailTitle">
+        <div class="dialog-head">
+            <span class="label tabular" id="detailIndex"></span>
+            <button type="button" class="pill" id="closeDetail" aria-label="Close project">Close ×</button>
+        </div>
+        <div id="detailArt" class="detail-art"></div>
+        <div class="detail-body">
+            <h2 id="detailTitle"></h2>
+            <div class="detail-meta" id="detailMeta"></div>
+            <p id="detailText"></p>
+        </div>
+    </dialog>
+
+    <dialog id="aboutDialog" aria-labelledby="aboutTitle">
+        <div class="dialog-head">
+            <span class="label">01 / ABOUT</span>
+            <button type="button" class="pill" id="closeAbout" aria-label="Close about dialog">Close ×</button>
+        </div>
+        <h2 id="aboutTitle" class="about-title">KRUTIK<br>CHAVDA<span class="dot">.</span></h2>
+        <p class="about-sub">Illustrator, Branding &amp; Packaging Designer based in India. Crafting distinctive visual
+            identities, tactile packaging systems, and custom illustration for independent brands since 2019.</p>
+        <div class="about-grid">
+            <div class="field">
+                <span class="label">Practice</span>
+                <span class="value">Illustration &amp; Packaging</span>
+            </div>
+            <div class="field">
+                <span class="label">Disciplines</span>
+                <span class="value">Identity, Type, Print</span>
+            </div>
+            <div class="field">
+                <span class="label">Location</span>
+                <span class="value">India</span>
+            </div>
+        </div>
+        <form id="aboutForm" class="about-form">
+            <label>
+                <span>Your name</span>
+                <input type="text" name="name" required placeholder="Alex Morgan">
+            </label>
+            <label>
+                <span>Email</span>
+                <input type="email" name="email" required placeholder="alex@company.com">
+            </label>
+            <label>
+                <span>Project brief</span>
+                <textarea name="brief" rows="3" required
+                    placeholder="Packaging, brand identity, illustration..."></textarea>
+            </label>
+            <div class="about-actions">
+                <button type="submit" class="cta-pill">Send inquiry ↗</button>
+                <span id="aboutStatus" class="about-status" role="status"></span>
+            </div>
+        </form>
+    </dialog>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
